@@ -46,7 +46,7 @@
     "oxlint": "*"
   },
   "devDependencies": {
-    "ava": "^6.4.1",
+    "ava": "^8.6.0",
     "oxfmt": "0.27.0",
     "oxlint": "^1.42.0",
     "tsup": "^8.5.1",
@@ -58,9 +58,9 @@
     }
   },
   "ava": {
-    "extensions": {
-      "ts": "module"
-    },
+    "extensions": [
+      "ts"
+    ],
     "nodeArguments": [
       "--experimental-strip-types"
     ],
