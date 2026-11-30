@@ -52,6 +52,11 @@
     "tsup": "^8.5.1",
     "typescript": "^5.9.3"
   },
+  "pnpm": {
+    "overrides": {
+      "tinypool": "^2.1.2"
+    }
+  },
   "ava": {
     "extensions": {
       "ts": "module"
