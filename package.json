@@ -62,5 +62,11 @@
     "files": [
       "src/**/*.test.ts"
     ]
+  },
+  "pnpm": {
+    "overrides": {
+      "oxfmt>tinypool": "^2.1.2",
+      "@mapbox/node-pre-gyp>tar": "^8.0.2"
+    }
   }
 }
